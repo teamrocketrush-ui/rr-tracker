@@ -9739,6 +9739,23 @@
           "comments": []
         }
       }
+    },
+    {
+      "id": "c28",
+      "name": "Rajnish Kumar",
+      "linkedinUrl": "https://www.linkedin.com/in/rajnishkumar/",
+      "status": "active",
+      "engagementType": "Pilot",
+      "months": {
+        "2026-12": {
+          "writer": "Nikhil",
+          "engager": null,
+          "postsTarget": "16-20",
+          "commentsTarget": null,
+          "posts": [],
+          "comments": []
+        }
+      }
     }
   ]
 }
