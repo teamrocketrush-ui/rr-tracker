@@ -9722,6 +9722,23 @@
           "comments": []
         }
       }
+    },
+    {
+      "id": "c27",
+      "name": "Ajay Patwari",
+      "linkedinUrl": "https://www.linkedin.com/in/patwariajay/",
+      "status": "active",
+      "engagementType": "Pilot",
+      "months": {
+        "2026-12": {
+          "writer": "Garvita",
+          "engager": null,
+          "postsTarget": "12",
+          "commentsTarget": null,
+          "posts": [],
+          "comments": []
+        }
+      }
     }
   ]
 }
