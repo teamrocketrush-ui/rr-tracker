@@ -9756,6 +9756,23 @@
           "comments": []
         }
       }
+    },
+    {
+      "id": "c29",
+      "name": "Krishna Nagpal",
+      "linkedinUrl": "https://www.linkedin.com/in/krishna-nagpal-8aa671231/",
+      "status": "active",
+      "engagementType": "Pilot",
+      "months": {
+        "2026-12": {
+          "writer": "Nikhil",
+          "engager": null,
+          "postsTarget": "12-16",
+          "commentsTarget": null,
+          "posts": [],
+          "comments": []
+        }
+      }
     }
   ]
 }
